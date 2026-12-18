@@ -163,7 +163,7 @@ function AdminDashboard() {
         <header className="flex flex-col gap-4 rounded-2xl border border-[#f0e5df] bg-white p-5 shadow-sm sm:flex-row sm:items-center sm:justify-between sm:p-7">
           <div>
             <Link className="font-display text-sm font-semibold text-[#a83216]" to="/">
-              Qamishtepa Food
+              Rayyon
             </Link>
             <h1 className="mt-2 font-display text-3xl text-[#2b211c]">Menyu boshqaruvi</h1>
             <p className="mt-1 text-sm text-[#806f66]">

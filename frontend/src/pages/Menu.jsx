@@ -82,8 +82,8 @@ function Menu() {
   useEffect(() => {
     document.title =
       activeCategory === 'Barchasi'
-        ? 'Qamishtepa Food | Menyu'
-        : `${activeCategory} | Qamishtepa Food`
+        ? 'Rayyon | Menyu'
+        : `${activeCategory} | Rayyon`
   }, [activeCategory])
 
   const categories = [
@@ -111,7 +111,7 @@ function Menu() {
             Gastronomik tajriba · Ochiq oshxona
           </span>
           <h1 className="mt-4 font-display text-[32px] leading-[1.12] tracking-[-0.04em] text-[#211a17] sm:text-[38px]">
-            Qamishtepa lazzatlari <span className="italic text-[#a83216]">an&apos;anasi</span>
+            Rayyon lazzatlari <span className="italic text-[#a83216]">an&apos;anasi</span>
           </h1>
           <p className="mt-3 max-w-[580px] text-[12px] leading-5 text-[#76665e]">
             O&apos;zbek oshpazlik merosi va zamonaviy gastronomiya uyg&apos;unligi.
@@ -132,7 +132,7 @@ function Menu() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/5" />
           <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between rounded bg-white/95 px-3 py-2.5 shadow-md">
             <div>
-              <h2 className="font-display text-[15px] text-[#2e221d]">Qamishtepa dasturxoni</h2>
+              <h2 className="font-display text-[15px] text-[#2e221d]">Rayyon dasturxoni</h2>
               <p className="mt-0.5 text-[9px] text-[#76665e]">Har bir taom alohida e&apos;tibor bilan</p>
             </div>
             <span className="text-lg text-[#a83216]" aria-hidden="true">✣</span>
@@ -191,7 +191,7 @@ function Menu() {
             <h2 id="menu-heading" className="font-display text-[21px] leading-tight text-[#2b211c]">
               Tavsiya etilgan taomlar
             </h2>
-            <p className="mt-1 text-[10px] text-[#806f66]">Qamishtepa oshpazining shaxsiy tavsiyalari</p>
+            <p className="mt-1 text-[10px] text-[#806f66]">Rayyon oshpazining shaxsiy tavsiyalari</p>
           </div>
           <span className="mb-1 rounded-full border border-[#efcfc1] bg-[#f9e9e2] px-2.5 py-1 text-[9px] text-[#a83216]">
             {visibleFoods.length} ta saralangan

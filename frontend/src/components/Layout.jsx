@@ -32,7 +32,7 @@ function Layout({ children }) {
               className="whitespace-nowrap font-display text-[18px] font-semibold tracking-[-0.04em] text-[#a83216] sm:text-[20px]"
               to="/"
             >
-              Qamishtepa Food
+              Rayyon
             </Link>
             <nav aria-label="Asosiy navigatsiya" className="flex items-center gap-3 text-[10px] sm:gap-6 sm:text-[11px]">
               {navigationLinks.map(({ label, to }) => {
@@ -78,9 +78,9 @@ function Layout({ children }) {
       <footer className="border-t border-[#f0e5df] bg-[#f6ede8]">
         <div className="mx-auto flex max-w-[1480px] flex-col items-center justify-between gap-3 px-5 py-5 text-[9px] text-[#705f56] sm:flex-row sm:px-8 lg:px-11">
           <div className="flex items-center gap-3">
-            <span className="font-display text-[15px] font-semibold text-[#a83216]">Qamishtepa Food</span>
+            <span className="font-display text-[15px] font-semibold text-[#a83216]">Rayyon</span>
             <span aria-hidden="true">·</span>
-            <span>© 2024 Qamishtepa Food. Barcha huquqlar himoyalangan.</span>
+            <span>© 2026 Rayyon. Barcha huquqlar himoyalangan.</span>
           </div>
           <div className="flex gap-5">
             <a className="hover:text-[#a83216]" href="#privacy">Maxfiylik siyosati</a>

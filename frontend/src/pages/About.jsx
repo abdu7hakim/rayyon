@@ -48,7 +48,7 @@ const features = [
 
 function About() {
   useEffect(() => {
-    document.title = 'Biz haqimizda | Qamishtepa Food'
+    document.title = 'Biz haqimizda | Rayyon'
   }, [])
 
   return (
@@ -56,20 +56,20 @@ function About() {
       <section className="grid overflow-hidden rounded-2xl border border-[#e9e2d7] bg-white shadow-[0_8px_28px_rgba(44,40,37,0.06)] lg:grid-cols-2">
         <div className="min-h-[280px] bg-[#e6d9c9] sm:min-h-[360px] lg:min-h-[440px]">
           <img
-            alt="Qamishtepa Food restoranining shinam ichki ko'rinishi"
+            alt="Rayyon restoranining shinam ichki ko'rinishi"
             className="h-full min-h-[280px] w-full object-cover sm:min-h-[360px] lg:min-h-[440px]"
             src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=90"
           />
         </div>
         <div className="flex flex-col justify-center px-6 py-9 sm:px-10 sm:py-12 lg:px-14">
           <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-terracotta">
-            Qamishtepa Food haqida
+            Rayyon haqida
           </span>
           <h1 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.03em] text-dark-brown sm:text-4xl lg:text-[42px]">
-            Qamishtepa Food Tarixi
+            Rayyon Tarixi
           </h1>
           <p className="mt-5 max-w-xl text-sm leading-7 text-[#6d665e] sm:text-base">
-            Qamishtepa Food&apos;ga xush kelibsiz — bu yerda o&apos;zbek
+            Rayyon&apos;ga xush kelibsiz — bu yerda o&apos;zbek
             dasturxoni an&apos;analari zamonaviy ta&apos;mlar bilan uchrashadi.
             Har bir mehmonimizni samimiyat bilan kutib olamiz va har bir taomni
             mehr bilan tayyorlaymiz.

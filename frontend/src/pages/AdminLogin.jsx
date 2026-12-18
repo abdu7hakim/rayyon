@@ -40,7 +40,7 @@ function AdminLogin() {
     <main className="grid min-h-screen place-items-center bg-[#F9F6F0] px-4 py-10">
       <section className="w-full max-w-md rounded-2xl border border-[#f0e5df] bg-white p-6 shadow-[0_8px_28px_rgba(80,48,32,0.08)] sm:p-9">
         <Link className="font-display text-sm font-semibold text-[#a83216]" to="/">
-          Qamishtepa Food
+          Rayyon
         </Link>
         <p className="mt-8 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#806f66]">
           Boshqaruv paneli

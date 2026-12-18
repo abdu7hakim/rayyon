@@ -1,4 +1,4 @@
-# Qamishtepa Food frontend
+# Rayyon frontend
 
 React va Vite asosidagi mijoz menyusi. Menyu Supabase'dagi `foods` jadvalidan
 faqat mavjud taomlarni o'qiydi; rasmlar `image_url` orqali ko'rsatiladi.
