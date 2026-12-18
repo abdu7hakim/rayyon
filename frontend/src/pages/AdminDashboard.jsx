@@ -162,7 +162,13 @@ function AdminDashboard() {
       <div className="mx-auto max-w-6xl">
         <header className="flex flex-col gap-4 rounded-3xl border border-border bg-surface/95 p-6 shadow-[0_10px_32px_rgba(74,58,43,0.055)] backdrop-blur-xl sm:flex-row sm:items-center sm:justify-between sm:p-8">
           <div>
-            <Link className="font-display text-sm font-bold text-bronze-dark" to="/">
+            <Link className="flex items-center gap-2 font-display text-sm font-bold text-bronze-dark" to="/">
+              <img
+                alt=""
+                aria-hidden="true"
+                className="h-9 w-9 rounded-xl object-cover ring-1 ring-border"
+                src="/rayyon-logo.png"
+              />
               Rayyon
             </Link>
             <h1 className="mt-2 font-display text-3xl font-semibold tracking-[-0.035em] text-ink">Menyu boshqaruvi</h1>

@@ -39,7 +39,13 @@ function AdminLogin() {
   return (
     <main className="grid min-h-screen place-items-center bg-cream px-4 py-10">
       <section className="w-full max-w-md rounded-3xl border border-border bg-surface/95 p-7 shadow-[0_18px_50px_rgba(74,58,43,0.09)] backdrop-blur-xl sm:p-10">
-        <Link className="font-display text-sm font-bold text-bronze-dark" to="/">
+        <Link className="flex items-center gap-2 font-display text-sm font-bold text-bronze-dark" to="/">
+          <img
+            alt=""
+            aria-hidden="true"
+            className="h-9 w-9 rounded-xl object-cover ring-1 ring-border"
+            src="/rayyon-logo.png"
+          />
           Rayyon
         </Link>
         <p className="mt-8 text-[11px] font-bold uppercase tracking-[0.16em] text-muted">

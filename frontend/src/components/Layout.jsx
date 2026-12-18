@@ -29,9 +29,15 @@ function Layout({ children }) {
         <div className="mx-auto flex h-[62px] max-w-[1480px] items-center justify-between px-5 sm:px-8 lg:px-11">
           <div className="flex items-center gap-4 sm:gap-8">
             <Link
-              className="whitespace-nowrap font-display text-[18px] font-bold tracking-[-0.04em] text-bronze-dark sm:text-[20px]"
+              className="flex items-center gap-2 whitespace-nowrap font-display text-[18px] font-bold tracking-[-0.04em] text-bronze-dark sm:text-[20px]"
               to="/"
             >
+              <img
+                alt=""
+                aria-hidden="true"
+                className="h-9 w-9 rounded-xl object-cover ring-1 ring-border"
+                src="/rayyon-logo.png"
+              />
               Rayyon
             </Link>
             <nav aria-label="Asosiy navigatsiya" className="flex items-center gap-3 text-[10px] sm:gap-6 sm:text-[11px]">
@@ -78,6 +84,11 @@ function Layout({ children }) {
       <footer className="border-t border-border bg-sand/70">
         <div className="mx-auto flex max-w-[1480px] flex-col items-center justify-between gap-3 px-5 py-5 text-[9px] text-muted sm:flex-row sm:px-8 lg:px-11">
           <div className="flex items-center gap-3">
+            <img
+              alt="Rayyon"
+              className="h-8 w-8 rounded-lg object-cover ring-1 ring-border"
+              src="/rayyon-logo.png"
+            />
             <span className="font-display text-[15px] font-bold text-bronze-dark">Rayyon</span>
             <span aria-hidden="true">·</span>
             <span>© 2026 Rayyon. Barcha huquqlar himoyalangan.</span>
