@@ -53,7 +53,7 @@ function AdminGuard({ children }) {
 
   if (loading) {
     return (
-      <main className="grid min-h-screen place-items-center bg-[#F9F6F0] p-5 text-sm text-[#76665e]">
+      <main className="grid min-h-screen place-items-center bg-cream p-5 text-sm text-muted">
         Tekshirilmoqda...
       </main>
     )
@@ -61,10 +61,10 @@ function AdminGuard({ children }) {
 
   if (error) {
     return (
-      <main className="grid min-h-screen place-items-center bg-[#F9F6F0] p-5">
-        <div className="max-w-md rounded-xl border border-red-200 bg-white p-6 text-center shadow-sm">
-          <p className="text-sm text-red-700" role="alert">{error}</p>
-          <Link className="mt-4 inline-block text-sm font-medium text-[#a83216]" to="/admin/login">
+      <main className="grid min-h-screen place-items-center bg-cream p-5">
+        <div className="max-w-md rounded-3xl border border-error/20 bg-surface p-7 text-center shadow-[0_12px_36px_rgba(74,58,43,0.07)]">
+          <p className="text-sm text-error" role="alert">{error}</p>
+          <Link className="mt-5 inline-block rounded-full bg-bronze px-5 py-3 text-sm font-semibold text-white hover:bg-bronze-dark" to="/admin/login">
             Kirish sahifasiga qaytish
           </Link>
         </div>

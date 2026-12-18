@@ -1,20 +1,29 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Playfair Display", Georgia, serif;
-  --font-serif: "Playfair Display", Georgia, serif;
-  --font-sans: "Plus Jakarta Sans", sans-serif;
-  --color-cream: #F9F6F0;
-  --color-terracotta: #C85A32;
-  --color-deep-green: #1E3A2F;
-  --color-dark-brown: #2C2825;
+  --font-display: "Manrope", "DM Sans", sans-serif;
+  --font-serif: "Manrope", "DM Sans", sans-serif;
+  --font-sans: "DM Sans", "Manrope", sans-serif;
+  --color-cream: #FDFBF7;
+  --color-surface: #FFFFFF;
+  --color-sand: #F3EEE8;
+  --color-sand-alt: #EFE9E1;
+  --color-border: #E5DDD3;
+  --color-ink: #2B2520;
+  --color-muted: #8A7F73;
+  --color-bronze: #A88763;
+  --color-bronze-dark: #927451;
+  --color-success: #4F7565;
+  --color-success-soft: #EDF4F0;
+  --color-error: #A64E46;
+  --color-error-soft: #FAEFEC;
 }
 
 :root {
   font-family: var(--font-sans);
-  color: #2C2825;
-  background: #F9F6F0;
+  color: #2B2520;
+  background: #FDFBF7;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -24,9 +33,39 @@
 body {
   min-width: 320px;
   margin: 0;
+  background: #FDFBF7;
 }
 
 button,
 a {
   -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a,
+input,
+textarea {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: 200ms;
+  transition-timing-function: ease;
+}
+
+::selection {
+  background: #E8DCCA;
+  color: #2B2520;
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modal-in 240ms ease-out both;
 }

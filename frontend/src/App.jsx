@@ -13,7 +13,7 @@ function App() {
     <Router>
       <Suspense
         fallback={
-          <main className="grid min-h-screen place-items-center bg-[#F9F6F0] p-5 text-sm text-[#76665e]">
+          <main className="grid min-h-screen place-items-center bg-cream p-5 text-sm text-muted">
             Yuklanmoqda...
           </main>
         }

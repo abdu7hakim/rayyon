@@ -37,27 +37,27 @@ function AdminLogin() {
   }
 
   return (
-    <main className="grid min-h-screen place-items-center bg-[#F9F6F0] px-4 py-10">
-      <section className="w-full max-w-md rounded-2xl border border-[#f0e5df] bg-white p-6 shadow-[0_8px_28px_rgba(80,48,32,0.08)] sm:p-9">
-        <Link className="font-display text-sm font-semibold text-[#a83216]" to="/">
+    <main className="grid min-h-screen place-items-center bg-cream px-4 py-10">
+      <section className="w-full max-w-md rounded-3xl border border-border bg-surface/95 p-7 shadow-[0_18px_50px_rgba(74,58,43,0.09)] backdrop-blur-xl sm:p-10">
+        <Link className="font-display text-sm font-bold text-bronze-dark" to="/">
           Rayyon
         </Link>
-        <p className="mt-8 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#806f66]">
+        <p className="mt-8 text-[11px] font-bold uppercase tracking-[0.16em] text-muted">
           Boshqaruv paneli
         </p>
-        <h1 className="mt-2 font-display text-3xl text-[#2b211c]">Admin kirishi</h1>
-        <p className="mt-2 text-sm leading-6 text-[#76665e]">
+        <h1 className="mt-2 font-display text-3xl font-semibold tracking-[-0.035em] text-ink">Admin kirishi</h1>
+        <p className="mt-2 text-sm leading-6 text-muted">
           Menyuni boshqarish uchun hisobingizga kiring.
         </p>
 
         <form className="mt-7 space-y-4" onSubmit={handleSubmit}>
           <div>
-            <label className="mb-1.5 block text-sm font-medium text-[#49372f]" htmlFor="admin-email">
+            <label className="mb-2 block text-sm font-medium text-ink" htmlFor="admin-email">
               Email
             </label>
             <input
               autoComplete="username"
-              className="w-full rounded-lg border border-[#e7d8d0] px-3.5 py-3 text-sm outline-none transition focus:border-[#a83216] focus:ring-2 focus:ring-[#a83216]/15"
+              className="w-full rounded-2xl border border-border bg-surface px-4 py-3 text-sm text-ink outline-none focus:border-bronze focus:ring-4 focus:ring-bronze/10"
               id="admin-email"
               onChange={(event) => setEmail(event.target.value)}
               required
@@ -67,12 +67,12 @@ function AdminLogin() {
           </div>
 
           <div>
-            <label className="mb-1.5 block text-sm font-medium text-[#49372f]" htmlFor="admin-password">
+            <label className="mb-2 block text-sm font-medium text-ink" htmlFor="admin-password">
               Parol
             </label>
             <input
               autoComplete="current-password"
-              className="w-full rounded-lg border border-[#e7d8d0] px-3.5 py-3 text-sm outline-none transition focus:border-[#a83216] focus:ring-2 focus:ring-[#a83216]/15"
+              className="w-full rounded-2xl border border-border bg-surface px-4 py-3 text-sm text-ink outline-none focus:border-bronze focus:ring-4 focus:ring-bronze/10"
               id="admin-password"
               onChange={(event) => setPassword(event.target.value)}
               required
@@ -82,13 +82,13 @@ function AdminLogin() {
           </div>
 
           {error && (
-            <p className="rounded-lg border border-red-200 bg-red-50 px-3.5 py-3 text-sm text-red-700" role="alert">
+            <p className="rounded-2xl border border-error/20 bg-error-soft px-4 py-3 text-sm text-error" role="alert">
               {error}
             </p>
           )}
 
           <button
-            className="w-full rounded-lg bg-[#a83216] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#8e2a14] disabled:cursor-not-allowed disabled:opacity-60"
+            className="w-full rounded-full bg-bronze px-4 py-3.5 text-sm font-semibold text-white shadow-sm shadow-bronze/15 hover:bg-bronze-dark disabled:cursor-not-allowed disabled:opacity-60"
             disabled={loading}
             type="submit"
           >

@@ -52,9 +52,9 @@ function About() {
   }, [])
 
   return (
-    <div className="space-y-8 pb-4 font-sans text-dark-brown sm:space-y-10">
-      <section className="grid overflow-hidden rounded-2xl border border-[#e9e2d7] bg-white shadow-[0_8px_28px_rgba(44,40,37,0.06)] lg:grid-cols-2">
-        <div className="min-h-[280px] bg-[#e6d9c9] sm:min-h-[360px] lg:min-h-[440px]">
+    <div className="space-y-12 pb-6 font-sans text-ink sm:space-y-16">
+      <section className="grid overflow-hidden rounded-3xl border border-border bg-surface shadow-[0_12px_40px_rgba(74,58,43,0.055)] lg:grid-cols-2">
+        <div className="min-h-[280px] bg-sand-alt sm:min-h-[360px] lg:min-h-[440px]">
           <img
             alt="Rayyon restoranining shinam ichki ko'rinishi"
             className="h-full min-h-[280px] w-full object-cover sm:min-h-[360px] lg:min-h-[440px]"
@@ -62,19 +62,19 @@ function About() {
           />
         </div>
         <div className="flex flex-col justify-center px-6 py-9 sm:px-10 sm:py-12 lg:px-14">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-terracotta">
+          <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-bronze-dark">
             Rayyon haqida
           </span>
-          <h1 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.03em] text-dark-brown sm:text-4xl lg:text-[42px]">
+          <h1 className="mt-4 font-display text-3xl font-semibold leading-tight tracking-[-0.035em] text-ink sm:text-4xl lg:text-[48px]">
             Rayyon Tarixi
           </h1>
-          <p className="mt-5 max-w-xl text-sm leading-7 text-[#6d665e] sm:text-base">
+          <p className="mt-5 max-w-xl text-sm leading-7 text-muted sm:text-base">
             Rayyon&apos;ga xush kelibsiz — bu yerda o&apos;zbek
             dasturxoni an&apos;analari zamonaviy ta&apos;mlar bilan uchrashadi.
             Har bir mehmonimizni samimiyat bilan kutib olamiz va har bir taomni
             mehr bilan tayyorlaymiz.
           </p>
-          <p className="mt-5 border-l-2 border-terracotta pl-4 text-sm leading-6 text-deep-green">
+          <p className="mt-6 border-l-2 border-bronze pl-4 text-sm leading-6 text-success">
             Milliy meros, mehr bilan pishirilgan taomlar va unutilmas
             mehmondo&apos;stlik.
           </p>
@@ -83,11 +83,11 @@ function About() {
 
       <section aria-labelledby="about-features-heading">
         <div className="mb-5 text-center sm:mb-7">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-terracotta">
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-bronze-dark">
             Bizning qadriyatlarimiz
           </p>
           <h2
-            className="mt-2 font-serif text-2xl text-dark-brown sm:text-3xl"
+            className="mt-3 font-display text-2xl font-semibold tracking-[-0.025em] text-ink sm:text-3xl"
             id="about-features-heading"
           >
             Bizni tanlash sabablari
@@ -96,24 +96,24 @@ function About() {
         <div className="grid gap-4 md:grid-cols-3">
           {features.map(({ title, description, Icon }) => (
             <article
-              className="rounded-xl border border-[#e9e2d7] bg-white p-6 shadow-[0_4px_18px_rgba(44,40,37,0.04)] sm:p-7"
+              className="rounded-3xl border border-border bg-surface p-7 shadow-[0_8px_24px_rgba(74,58,43,0.04)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_14px_32px_rgba(74,58,43,0.08)]"
               key={title}
             >
-              <span className="grid h-12 w-12 place-items-center rounded-xl bg-[#eaf0eb] text-deep-green">
+              <span className="grid h-13 w-13 place-items-center rounded-2xl border border-border bg-sand text-bronze-dark">
                 <Icon />
               </span>
-              <h3 className="mt-5 font-serif text-xl text-dark-brown">{title}</h3>
-              <p className="mt-2 text-sm leading-6 text-[#6d665e]">{description}</p>
+              <h3 className="mt-5 font-display text-xl font-semibold text-ink">{title}</h3>
+              <p className="mt-3 text-sm leading-6 text-muted">{description}</p>
             </article>
           ))}
         </div>
       </section>
 
-      <blockquote className="rounded-2xl bg-deep-green px-6 py-9 text-center text-white shadow-[0_8px_24px_rgba(30,58,47,0.12)] sm:px-10 sm:py-12">
-        <span aria-hidden="true" className="font-serif text-4xl leading-none text-[#e7b59d]">
+      <blockquote className="rounded-3xl border border-success/20 bg-success px-6 py-10 text-center text-white shadow-[0_12px_32px_rgba(79,117,101,0.12)] sm:px-10 sm:py-14">
+        <span aria-hidden="true" className="font-display text-5xl leading-none text-sand-alt">
           “
         </span>
-        <p className="mt-2 font-serif text-2xl leading-snug sm:text-3xl">
+        <p className="mt-3 font-display text-2xl font-medium leading-snug tracking-[-0.02em] sm:text-3xl">
           Har bir taom - bu san&apos;at asari.
         </p>
       </blockquote>
