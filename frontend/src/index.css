@@ -1,39 +1,60 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Manrope", "DM Sans", sans-serif;
-  --font-serif: "Manrope", "DM Sans", sans-serif;
-  --font-sans: "DM Sans", "Manrope", sans-serif;
-  --color-cream: #FDFBF7;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Prestige Warm Ivory & Espresso Palette */
+  --color-cream: #FBF8F3;
   --color-surface: #FFFFFF;
-  --color-sand: #F3EEE8;
-  --color-sand-alt: #EFE9E1;
-  --color-border: #E5DDD3;
-  --color-ink: #2B2520;
-  --color-muted: #8A7F73;
-  --color-bronze: #A88763;
-  --color-bronze-dark: #927451;
-  --color-success: #4F7565;
-  --color-success-soft: #EDF4F0;
-  --color-error: #A64E46;
-  --color-error-soft: #FAEFEC;
+  --color-sand: #F2EBE0;
+  --color-sand-alt: #EAE0D1;
+  --color-border: #E2D7C7;
+
+  /* Deep Obsidian Espresso */
+  --color-espresso: #171310;
+  --color-espresso-soft: #221C17;
+  --color-espresso-muted: #2F261F;
+
+  /* Primary Inks */
+  --color-ink: #1F1915;
+  --color-muted: #706458;
+
+  /* Antique Champagne Gold / Bronze */
+  --color-gold: #C6A15B;
+  --color-gold-light: #DFC080;
+  --color-bronze: #9D7A3C;
+  --color-bronze-dark: #7D5E29;
+
+  /* Noble Emerald Accent */
+  --color-emerald: #1E4337;
+  --color-success: #2F6653;
+  --color-success-soft: #EAF4F0;
+  --color-error: #9F3E36;
+  --color-error-soft: #FBEFEC;
 }
 
 :root {
   font-family: var(--font-sans);
-  color: #2B2520;
-  background: #FDFBF7;
+  color: var(--color-ink);
+  background: var(--color-cream);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
 }
 
 body {
   min-width: 320px;
   margin: 0;
-  background: #FDFBF7;
+  background-color: var(--color-cream);
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(198, 161, 91, 0.085), transparent 65%),
+    radial-gradient(ellipse 50% 40% at 100% 60%, rgba(157, 122, 60, 0.04), transparent 70%);
+  background-attachment: fixed;
+  color: var(--color-ink);
 }
 
 button,
@@ -44,21 +65,49 @@ a {
 button,
 a,
 input,
-textarea {
+textarea,
+select {
   transition-property: color, background-color, border-color, box-shadow, transform, opacity;
   transition-duration: 200ms;
-  transition-timing-function: ease;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 ::selection {
-  background: #E8DCCA;
-  color: #2B2520;
+  background: rgba(198, 161, 91, 0.28);
+  color: #171310;
+}
+
+/* Gold tint filter for the black transparent Rayyon logo on dark surfaces */
+.logo-gold {
+  filter: brightness(0) saturate(100%) invert(74%) sepia(24%) saturate(805%) hue-rotate(3deg) brightness(93%) contrast(88%);
+}
+
+.logo-ivory {
+  filter: brightness(0) invert(0.96);
+}
+
+.logo-espresso {
+  filter: brightness(0) saturate(100%) invert(8%) sepia(14%) saturate(750%) hue-rotate(350deg) brightness(95%) contrast(92%);
+}
+
+/* Hide scrollbars cleanly for horizontal category pills */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle luxury ornament line */
+.gold-hairline {
+  background: linear-gradient(90deg, transparent, rgba(198, 161, 91, 0.55), transparent);
 }
 
 @keyframes modal-in {
   from {
     opacity: 0;
-    transform: translateY(10px) scale(0.985);
+    transform: translateY(14px) scale(0.98);
   }
   to {
     opacity: 1;
@@ -66,6 +115,65 @@ textarea {
   }
 }
 
+@keyframes sheet-up {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
 .animate-modal-in {
-  animation: modal-in 240ms ease-out both;
+  animation: modal-in 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-sheet-up {
+  animation: sheet-up 300ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-toast-in {
+  animation: toast-in 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Safe area bottom padding for notched phones */
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-in,
+  .animate-sheet-up,
+  .animate-fade-in-up,
+  .animate-toast-in {
+    animation: none;
+  }
 }
