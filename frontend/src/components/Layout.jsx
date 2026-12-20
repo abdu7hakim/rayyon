@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import BrandLogo from './BrandLogo.jsx'
 import {
@@ -13,9 +14,37 @@ import {
 import { restaurantInfo } from '../config/restaurant.js'
 
 function Layout({ children }) {
-  const { pathname } = useLocation()
-  const isMenuActive = pathname === '/' || pathname === '/menu'
-  const isAboutActive = pathname === '/about'
+  const { pathname, hash } = useLocation()
+  const isContactActive = hash === '#contact'
+  const isMenuActive = !isContactActive && (pathname === '/' || pathname === '/menu')
+  const isAboutActive = !isContactActive && pathname === '/about'
+
+  useEffect(() => {
+    const frameId = window.requestAnimationFrame(() => {
+      if (hash) {
+        const target = document.querySelector(hash)
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' })
+          return
+        }
+      }
+      window.scrollTo({ top: 0, left: 0, behavior: 'smooth' })
+    })
+
+    return () => window.cancelAnimationFrame(frameId)
+  }, [pathname, hash])
+
+  const scrollToMenu = () => {
+    if (pathname === '/' && hash === '#menu-heading') {
+      document.querySelector('#menu-heading')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
+  }
+
+  const scrollToTop = () => {
+    if (!hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: 'smooth' })
+    }
+  }
 
   return (
     <div className="min-h-screen bg-cream text-ink flex flex-col">
@@ -26,6 +55,7 @@ function Layout({ children }) {
             <Link
               className="group flex items-center gap-2.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
               to="/"
+              onClick={scrollToTop}
             >
               <span className="grid h-10 w-10 place-items-center rounded-full border border-gold/30 bg-gold/5 transition group-hover:border-gold/60 group-hover:bg-gold/10 sm:h-11 sm:w-11">
                 <BrandLogo size="sm" tone="gold" />
@@ -46,7 +76,8 @@ function Layout({ children }) {
                 className={`relative py-2 text-[12px] font-medium uppercase tracking-[0.16em] transition ${
                   isMenuActive ? 'text-gold-light' : 'text-cream/70 hover:text-gold-light'
                 }`}
-                to="/"
+                to="/#menu-heading"
+                onClick={scrollToMenu}
               >
                 Menyu
                 {isMenuActive && (
@@ -59,6 +90,7 @@ function Layout({ children }) {
                   isAboutActive ? 'text-gold-light' : 'text-cream/70 hover:text-gold-light'
                 }`}
                 to="/about"
+                onClick={scrollToTop}
               >
                 Biz haqimizda
                 {isAboutActive && (
@@ -66,10 +98,16 @@ function Layout({ children }) {
                 )}
               </Link>
               <a
-                className="relative py-2 text-[12px] font-medium uppercase tracking-[0.16em] text-cream/70 transition hover:text-gold-light"
+                aria-current={isContactActive ? 'location' : undefined}
+                className={`relative py-2 text-[12px] font-medium uppercase tracking-[0.16em] transition ${
+                  isContactActive ? 'text-gold-light' : 'text-cream/70 hover:text-gold-light'
+                }`}
                 href="#contact"
               >
                 Aloqa
+                {isContactActive && (
+                  <span className="absolute inset-x-0 -bottom-[1px] h-[2px] rounded-full bg-gradient-to-r from-transparent via-gold to-transparent" />
+                )}
               </a>
             </nav>
           </div>
@@ -98,7 +136,7 @@ function Layout({ children }) {
 
       {/* Prestigious Restaurant Info Footer */}
       <footer
-        className="relative mt-auto overflow-hidden border-t border-gold/25 bg-espresso text-cream pb-20 sm:pb-0"
+        className="relative mt-auto scroll-mt-[68px] overflow-hidden border-t border-gold/25 bg-espresso text-cream pb-20 sm:scroll-mt-[76px] sm:pb-0"
         id="contact"
       >
         <div
@@ -260,7 +298,8 @@ function Layout({ children }) {
             className={`flex flex-col items-center gap-1 rounded-2xl py-1.5 text-[10px] font-medium tracking-wide ${
               isMenuActive ? 'bg-gold/15 text-gold-light' : 'text-cream/65'
             }`}
-            to="/"
+            to="/#menu-heading"
+            onClick={scrollToMenu}
           >
             <MenuBookIcon className="h-5 w-5" />
             Menyu
@@ -271,12 +310,16 @@ function Layout({ children }) {
               isAboutActive ? 'bg-gold/15 text-gold-light' : 'text-cream/65'
             }`}
             to="/about"
+            onClick={scrollToTop}
           >
             <InfoCircleIcon className="h-5 w-5" />
             Biz haqimizda
           </Link>
           <a
-            className="flex flex-col items-center gap-1 rounded-2xl py-1.5 text-[10px] font-medium tracking-wide text-cream/65 active:bg-gold/15 active:text-gold-light"
+            aria-current={isContactActive ? 'location' : undefined}
+            className={`flex flex-col items-center gap-1 rounded-2xl py-1.5 text-[10px] font-medium tracking-wide ${
+              isContactActive ? 'bg-gold/15 text-gold-light' : 'text-cream/65'
+            }`}
             href="#contact"
           >
             <MapPinIcon className="h-5 w-5" />

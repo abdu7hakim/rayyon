@@ -386,7 +386,7 @@ function Menu() {
               {activeCategory === 'Barchasi' ? 'To‘liq kolleksiya' : 'Tanlangan bo‘lim'}
             </p>
             <h2
-              className="mt-1 font-display text-[32px] font-semibold leading-none tracking-[-0.015em] text-ink sm:text-[40px]"
+              className="mt-1 scroll-mt-[90px] font-display text-[32px] font-semibold leading-none tracking-[-0.015em] text-ink sm:scroll-mt-[100px] sm:text-[40px]"
               id="menu-heading"
             >
               {activeCategory === 'Barchasi' ? 'Tavsiya etilgan taomlar' : activeCategory}

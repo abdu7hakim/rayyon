@@ -13,9 +13,9 @@ export const restaurantInfo = {
   workingDaysNote: 'Dam olish kunlarisiz',
   instagramHandle: '@rayyon.milliy.taomlar',
   instagramUrl: 'https://instagram.com/rayyon.milliy.taomlar',
-  telegramHandle: '@rayyon_cafe',
-  telegramUrl: 'https://t.me/rayyon_cafe',
-  mapUrl: 'https://yandex.uz/maps/?text=Rayyon%20milliy%20taomlari%2C%20Qumtepa%20krugi%2C%20Farg%27ona',
+  telegramHandle: '@rayyonkafe',
+  telegramUrl: 'https://t.me/rayyonkafe',
+  mapUrl: 'https://maps.app.goo.gl/78MBTF3hbftsU5gT9',
   amenities: [
     {
       key: 'hall',
